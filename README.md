@@ -1,6 +1,6 @@
 # HotelPro: Hotel Management and Room Booking System
 
-Roomly is a full-stack MERN web application (MongoDB, Express, React, Node.js). Customers browse rooms, check availability for their dates, book through a **demonstration** checkout, view their bookings and cancel eligible ones. Administrators manage room listings, see every booking and view registered users.
+HotelPro is a full-stack MERN web application (MongoDB, Express, React, Node.js). Customers browse rooms, check availability for their dates, book through a **demonstration** checkout, view their bookings and cancel eligible ones. Administrators manage room listings, see every booking and view registered users.
 
 > **Honest status.** All source files were written and the date/booking logic unit tests pass (`npm test` in `server/`). The client JSX was syntax-checked. The app itself has **not** been run end to end by the author: the build environment had no network, so `npm install`, MongoDB, `vite build` and the API/UI workflows could not be executed. Follow the checklist in section 17 on your machine and fix anything it turns up.
 
