@@ -1,4 +1,4 @@
-# HotelPro: Hotel Management and Room Booking System
+# Roomly: Hotel Management and Room Booking System
 
 HotelPro is a full-stack MERN web application (MongoDB, Express, React, Node.js). Customers browse rooms, check availability for their dates, book through a **demonstration** checkout, view their bookings and cancel eligible ones. Administrators manage room listings, see every booking and view registered users.
 
